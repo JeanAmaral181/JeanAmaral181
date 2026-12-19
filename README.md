@@ -27,3 +27,4 @@ Elixir · TypeScript · React · React Native · SQL · n8n · Python
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JeanAmaral181/JeanAmaral181/output/github-snake.svg" />
   <img alt="Snake animation eating my GitHub contribution graph" src="https://raw.githubusercontent.com/JeanAmaral181/JeanAmaral181/output/github-snake.svg" />
 </picture>
+ 
