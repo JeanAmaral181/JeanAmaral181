@@ -9,7 +9,7 @@ for them. I review everything before it ships.
 
 ## Projects
 
-- [skills](https://github.com/jeanamaralsilva/skills): four open source agent
+- [skills](https://github.com/JeanAmaral181/skills): four open source agent
   skills that review UX, dependencies, code and tests of mobile apps.
   Every data row has a source.
 - Hefesto (private): batch provisioning for vehicle cameras and GPS trackers,
@@ -26,7 +26,7 @@ Elixir · TypeScript · React · React Native · SQL · n8n · Python
 [LinkedIn](https://www.linkedin.com/in/jeanamaralsilva)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jeanamaralsilva/jeanamaralsilva/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jeanamaralsilva/jeanamaralsilva/output/github-snake.svg" />
-  <img alt="Snake animation eating my GitHub contribution graph" src="https://raw.githubusercontent.com/jeanamaralsilva/jeanamaralsilva/output/github-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JeanAmaral181/JeanAmaral181/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JeanAmaral181/JeanAmaral181/output/github-snake.svg" />
+  <img alt="Snake animation eating my GitHub contribution graph" src="https://raw.githubusercontent.com/JeanAmaral181/JeanAmaral181/output/github-snake.svg" />
 </picture>
